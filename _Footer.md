@@ -1,0 +1,1 @@
+You need to install zabbix-sender on unbound
