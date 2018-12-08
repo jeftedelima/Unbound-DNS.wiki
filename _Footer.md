@@ -1,4 +1,5 @@
-## You need to install [zabbix_sender](https://www.zabbix.com/documentation/3.4/manual/concepts/sender) on unbound
+## You need to install [zabbix_sender](https://www.zabbix.com/download) on unbound
+[Zabbix Sender Documentation](https://www.zabbix.com/documentation/3.4/manual/concepts/sender)
 
 
 ## Graphs numbers of answers: 
